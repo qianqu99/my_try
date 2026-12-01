@@ -12,6 +12,7 @@ dependencies = [
     "charset-normalizer==3.5.2",
     "fastapi[standard]>=0.146.0",
     "idna==3.20",
+    "psycopg[binary]>=3.3.9",
     "pypinyin>=0.55.0",
     "python-dotenv>=1.2.4",
     "requests==2.34.2",

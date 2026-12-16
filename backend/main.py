@@ -34,7 +34,7 @@ def get_session_id(request: Request, response: Response) -> str:
         response.set_cookie(
             "session_id", sid,
             httponly=True, samesite="lax",
-            secure=True, 
+            secure=True,
             max_age=60 * 60 * 24 * 30,            # 记 30 天
         )
     return sid
@@ -45,7 +45,7 @@ profile = {
     "featuredWork": {
         "kicker": "作品",
         "title": "文字实验室",
-        "copy": "拼音和情绪，挖掘中文里的细节",
+        "copy": "拼音和情感，挖掘中文里的细节",
         "linkLabel": "打开作品",
     },
     "identity": {
